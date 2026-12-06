@@ -1,0 +1,232 @@
+{
+  "run_id": "acbca50e-020c-4f1d-b494-267761bceec6",
+  "timestamp": "2026-12-03T23:01:36.365837+00:00",
+  "ammeter": "entes",
+  "config": {
+    "sampling": {
+      "measurements_count": 20,
+      "total_duration_seconds": 10,
+      "sampling_frequency_hz": 2
+    },
+    "timeout_seconds": 5,
+    "ammeter": {
+      "port": 5002,
+      "command": "MEASURE_ENTES -get_data"
+    }
+  },
+  "stop_reason": "count_limit",
+  "duration_s": 9.502143916906789,
+  "attempted": 20,
+  "successful": 20,
+  "failed": 0,
+  "missed_slots": 0,
+  "attempts": [
+    {
+      "slot": 0,
+      "scheduled_s": 0.0,
+      "started_s": 9.171199053525925e-07,
+      "latency_s": 0.0006212498992681503,
+      "timing_error_s": 9.171199053525925e-07,
+      "current_amps": 71.97481513548784,
+      "measured_at": "2026-12-04T01:01:26.864120+02:00",
+      "error": null
+    },
+    {
+      "slot": 1,
+      "scheduled_s": 0.5,
+      "started_s": 0.5050299579743296,
+      "latency_s": 0.0011289999820291996,
+      "timing_error_s": 0.005029957974329591,
+      "current_amps": 111.09122366803956,
+      "measured_at": "2026-12-04T01:01:27.369641+02:00",
+      "error": null
+    },
+    {
+      "slot": 2,
+      "scheduled_s": 1.0,
+      "started_s": 1.0042790418956429,
+      "latency_s": 0.0011882500257343054,
+      "timing_error_s": 0.004279041895642877,
+      "current_amps": 162.75280581647345,
+      "measured_at": "2026-12-04T01:01:27.868938+02:00",
+      "error": null
+    },
+    {
+      "slot": 3,
+      "scheduled_s": 1.5,
+      "started_s": 1.5030973749235272,
+      "latency_s": 0.0018252921290695667,
+      "timing_error_s": 0.0030973749235272408,
+      "current_amps": 172.40287344037517,
+      "measured_at": "2026-12-04T01:01:28.368378+02:00",
+      "error": null
+    },
+    {
+      "slot": 4,
+      "scheduled_s": 2.0,
+      "started_s": 2.0022157919593155,
+      "latency_s": 0.001643582945689559,
+      "timing_error_s": 0.0022157919593155384,
+      "current_amps": 12.730221342280771,
+      "measured_at": "2026-12-04T01:01:28.867314+02:00",
+      "error": null
+    },
+    {
+      "slot": 5,
+      "scheduled_s": 2.5,
+      "started_s": 2.502440166892484,
+      "latency_s": 0.000954250106588006,
+      "timing_error_s": 0.0024401668924838305,
+      "current_amps": 23.38690630839669,
+      "measured_at": "2026-12-04T01:01:29.366862+02:00",
+      "error": null
+    },
+    {
+      "slot": 6,
+      "scheduled_s": 3.0,
+      "started_s": 3.000502666924149,
+      "latency_s": 0.0014303750358521938,
+      "timing_error_s": 0.000502666924148798,
+      "current_amps": 81.6842155202081,
+      "measured_at": "2026-12-04T01:01:29.865390+02:00",
+      "error": null
+    },
+    {
+      "slot": 7,
+      "scheduled_s": 3.5,
+      "started_s": 3.505037249997258,
+      "latency_s": 0.001198125071823597,
+      "timing_error_s": 0.005037249997258186,
+      "current_amps": 23.649464222749288,
+      "measured_at": "2026-12-04T01:01:30.369701+02:00",
+      "error": null
+    },
+    {
+      "slot": 8,
+      "scheduled_s": 4.0,
+      "started_s": 4.005032167071477,
+      "latency_s": 0.0013882499188184738,
+      "timing_error_s": 0.005032167071476579,
+      "current_amps": 174.36947097107353,
+      "measured_at": "2026-12-04T01:01:30.869863+02:00",
+      "error": null
+    },
+    {
+      "slot": 9,
+      "scheduled_s": 4.5,
+      "started_s": 4.504434583010152,
+      "latency_s": 0.0014942919369786978,
+      "timing_error_s": 0.004434583010151982,
+      "current_amps": 21.01839294429544,
+      "measured_at": "2026-12-04T01:01:31.369372+02:00",
+      "error": null
+    },
+    {
+      "slot": 10,
+      "scheduled_s": 5.0,
+      "started_s": 5.00504416693002,
+      "latency_s": 0.00130175007507205,
+      "timing_error_s": 0.0050441669300198555,
+      "current_amps": 99.55322104198882,
+      "measured_at": "2026-12-04T01:01:31.869781+02:00",
+      "error": null
+    },
+    {
+      "slot": 11,
+      "scheduled_s": 5.5,
+      "started_s": 5.504191166954115,
+      "latency_s": 0.0019450830295681953,
+      "timing_error_s": 0.004191166954115033,
+      "current_amps": 23.347007205150952,
+      "measured_at": "2026-12-04T01:01:32.369554+02:00",
+      "error": null
+    },
+    {
+      "slot": 12,
+      "scheduled_s": 6.0,
+      "started_s": 6.005044708028436,
+      "latency_s": 0.0013922089710831642,
+      "timing_error_s": 0.005044708028435707,
+      "current_amps": 50.39523808039067,
+      "measured_at": "2026-12-04T01:01:32.869862+02:00",
+      "error": null
+    },
+    {
+      "slot": 13,
+      "scheduled_s": 6.5,
+      "started_s": 6.501619582995772,
+      "latency_s": 0.002186958910897374,
+      "timing_error_s": 0.0016195829957723618,
+      "current_amps": 18.25777790147529,
+      "measured_at": "2026-12-04T01:01:33.367230+02:00",
+      "error": null
+    },
+    {
+      "slot": 14,
+      "scheduled_s": 7.0,
+      "started_s": 7.004868624964729,
+      "latency_s": 0.0011015001218765974,
+      "timing_error_s": 0.0048686249647289515,
+      "current_amps": 48.65818470688992,
+      "measured_at": "2026-12-04T01:01:33.869399+02:00",
+      "error": null
+    },
+    {
+      "slot": 15,
+      "scheduled_s": 7.5,
+      "started_s": 7.504464207915589,
+      "latency_s": 0.0017782091163098812,
+      "timing_error_s": 0.004464207915589213,
+      "current_amps": 57.80117478343837,
+      "measured_at": "2026-12-04T01:01:34.369615+02:00",
+      "error": null
+    },
+    {
+      "slot": 16,
+      "scheduled_s": 8.0,
+      "started_s": 8.005017125047743,
+      "latency_s": 0.0008264579810202122,
+      "timing_error_s": 0.0050171250477433205,
+      "current_amps": 107.65299107378678,
+      "measured_at": "2026-12-04T01:01:34.869269+02:00",
+      "error": null
+    },
+    {
+      "slot": 17,
+      "scheduled_s": 8.5,
+      "started_s": 8.500955833122134,
+      "latency_s": 0.0011069998145103455,
+      "timing_error_s": 0.0009558331221342087,
+      "current_amps": 56.007641793506366,
+      "measured_at": "2026-12-04T01:01:35.365471+02:00",
+      "error": null
+    },
+    {
+      "slot": 18,
+      "scheduled_s": 9.0,
+      "started_s": 9.004785707918927,
+      "latency_s": 0.0012973751872777939,
+      "timing_error_s": 0.0047857079189270735,
+      "current_amps": 14.17198374754515,
+      "measured_at": "2026-12-04T01:01:35.869486+02:00",
+      "error": null
+    },
+    {
+      "slot": 19,
+      "scheduled_s": 9.5,
+      "started_s": 9.500151291955262,
+      "latency_s": 0.0019795000553131104,
+      "timing_error_s": 0.00015129195526242256,
+      "current_amps": 47.34808495824243,
+      "measured_at": "2026-12-04T01:01:36.365531+02:00",
+      "error": null
+    }
+  ],
+  "statistics": {
+    "mean": 68.91268473308973,
+    "median": 53.20143993694852,
+    "std_dev": 53.18639225335657,
+    "min": 12.730221342280771,
+    "max": 174.36947097107353
+  }
+}
